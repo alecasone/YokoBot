@@ -7,7 +7,7 @@
     "atlasTitle": "Relationship Atlas",
     "tagline": "The children under the great sun of Helios"
   },
-  "generatedAt": "2026-11-28T00:18:34.8263436+00:00",
+  "generatedAt": "2026-12-03T03:45:34.1473012+00:00",
   "characters": [
     {
       "publicId": "51200761-18ea-4ebf-aa2d-7421d6ee1e7d",
@@ -222,6 +222,30 @@
       "properties": {
         "eyecolor": "Brown",
         "hair-colour": "Dark brown"
+      }
+    },
+    {
+      "publicId": "5f818689-bcf6-4c12-abf7-280b296f4b44",
+      "name": "Clarus Ovidius",
+      "owner": {
+        "displayName": "Kadi",
+        "discordId": "386898938893959169"
+      },
+      "aliases": [],
+      "age": "27",
+      "gender": "Male",
+      "region": "Florence",
+      "occupation": "Famous Musician",
+      "approvedAt": "2026-11-29T17:50:20.6430887+00:00",
+      "reference": {
+        "kind": "sheet",
+        "format": "link",
+        "value": "https://docs.google.com/document/d/1BSHh8TbM6xa44wQKDDE-YSNa4717eUUTcVROrpKwyV0/edit?usp=sharing"
+      },
+      "properties": {
+        "eyecolor": "Sky blue",
+        "hair-colour": "Golden blonde",
+        "quote": "\u0022Let the music rise and watch. So shall I.\u0022"
       }
     },
     {
@@ -717,6 +741,30 @@
       }
     },
     {
+      "publicId": "130a626c-c198-440f-87d3-55265eb725fc",
+      "name": "Reinhart De Vos",
+      "owner": {
+        "displayName": "Rad",
+        "discordId": "326748127652478987"
+      },
+      "aliases": [],
+      "age": "24",
+      "gender": "Male",
+      "region": "Nomadic",
+      "occupation": "Spymaster of The Forgotten",
+      "approvedAt": "2026-12-03T03:28:17.3203759+00:00",
+      "reference": {
+        "kind": "sheet",
+        "format": "link",
+        "value": "https://docs.google.com/document/d/1fkX8qoZFHyYFAKrnCgr1GyhyOk8AkGgu8czda92WGYE/edit?tab=t.0"
+      },
+      "properties": {
+        "eyecolor": "Blue",
+        "hair-colour": "Black",
+        "quote": "\u201CWe all wear masks, and the time comes when we cannot remove them without removing some of our own skin.\u201D"
+      }
+    },
+    {
       "publicId": "4dfc0700-806d-4187-83c6-daec05562cf1",
       "name": "Rene Ashborne",
       "owner": {
@@ -786,6 +834,34 @@
         "eyecolor": "Blue",
         "hair-colour": "Dark brown",
         "quote": "\u201CTrue power is displayed in kind restraint to those you hate, and affectionate care for those you love.\u201D"
+      }
+    },
+    {
+      "publicId": "f73c9277-9bb6-4fde-bac9-4525504c86d3",
+      "name": "Selene Notte",
+      "owner": {
+        "displayName": "Sammi",
+        "discordId": "297548030163288065"
+      },
+      "aliases": [
+        "Hematite",
+        "Silverlight",
+        "The Blood Witch"
+      ],
+      "age": "19",
+      "gender": "Female",
+      "region": "Obelia",
+      "occupation": "Fourth Council Member of the Forgotten",
+      "approvedAt": "2026-12-03T01:44:28.8860908+00:00",
+      "reference": {
+        "kind": "sheet",
+        "format": "link",
+        "value": "https://docs.google.com/document/d/1DkAkrQb3FE_3ELcE6k58sLxg9sD-6D5H7K8G5xecXMM/edit?usp=sharing"
+      },
+      "properties": {
+        "eyecolor": "Pale green",
+        "hair-colour": "Pale blonde",
+        "quote": "\u201CI am made of tragedy, I bleed light and only shine in darkness.\u201D"
       }
     },
     {
@@ -1535,6 +1611,14 @@
       "preferDirection": true
     },
     {
+      "id": "societal-artist",
+      "displayName": "Artist",
+      "category": "Societal",
+      "inverseId": "societal-muse",
+      "perspectiveLabel": "Artist of",
+      "preferDirection": true
+    },
+    {
       "id": "societal-bodyguard",
       "displayName": "Bodyguard",
       "category": "Societal",
@@ -1796,6 +1880,14 @@
       "category": "Societal",
       "inverseId": "societal-supplier",
       "perspectiveLabel": "Merchant buyer of",
+      "preferDirection": false
+    },
+    {
+      "id": "societal-muse",
+      "displayName": "Muse",
+      "category": "Societal",
+      "inverseId": "societal-artist",
+      "perspectiveLabel": "Muse of",
       "preferDirection": false
     },
     {
@@ -2175,6 +2267,15 @@
     },
     {
       "sourceCharacterId": "0bd02d12-1f60-4223-8f99-4a533bd93baf",
+      "targetCharacterId": "5f818689-bcf6-4c12-abf7-280b296f4b44",
+      "typeId": "societal-muse",
+      "displayName": "Muse",
+      "category": "Societal",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "0bd02d12-1f60-4223-8f99-4a533bd93baf",
       "targetCharacterId": "62999042-4409-45d6-babd-b5ab4d2716e6",
       "typeId": "social-close-friend",
       "displayName": "Close friend",
@@ -2310,6 +2411,15 @@
     },
     {
       "sourceCharacterId": "197772ed-5b84-4a9e-9e02-3db9e5f60363",
+      "targetCharacterId": "22e29e80-1195-4dfc-9188-1610e2734717",
+      "typeId": "social-former-friend",
+      "displayName": "Former friend",
+      "category": "Social",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "197772ed-5b84-4a9e-9e02-3db9e5f60363",
       "targetCharacterId": "2d6e7a7d-cdf6-405d-b87b-1d008f383a01",
       "typeId": "biological-sibling",
       "displayName": "Biological sibling",
@@ -2373,6 +2483,15 @@
     },
     {
       "sourceCharacterId": "22e29e80-1195-4dfc-9188-1610e2734717",
+      "targetCharacterId": "197772ed-5b84-4a9e-9e02-3db9e5f60363",
+      "typeId": "social-former-friend",
+      "displayName": "Former friend",
+      "category": "Social",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "22e29e80-1195-4dfc-9188-1610e2734717",
       "targetCharacterId": "247007df-a3e3-4305-825b-9feb30012a9d",
       "typeId": "social-childhood-friend",
       "displayName": "Childhood friend",
@@ -2412,6 +2531,24 @@
       "targetCharacterId": "8ed128d1-cb37-48b1-9e06-f711cd8d7d6f",
       "typeId": "social-childhood-friend",
       "displayName": "Childhood friend",
+      "category": "Social",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "22e29e80-1195-4dfc-9188-1610e2734717",
+      "targetCharacterId": "f8b0be58-36d7-4d6c-9471-0f9103febcd0",
+      "typeId": "romantic-platonic-soulmate",
+      "displayName": "Platonic soulmate",
+      "category": "Romantic",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "22e29e80-1195-4dfc-9188-1610e2734717",
+      "targetCharacterId": "f8b0be58-36d7-4d6c-9471-0f9103febcd0",
+      "typeId": "social-best-friend",
+      "displayName": "Best friend",
       "category": "Social",
       "isInferred": false,
       "explanation": null
@@ -2602,6 +2739,15 @@
       "typeId": "romantic-consort",
       "displayName": "Consort",
       "category": "Romantic",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "4904d960-068b-4c18-b1a4-827c9f0f0440",
+      "targetCharacterId": "90fa5724-6ed4-45f9-8b9d-6c0e2a6522ab",
+      "typeId": "social-friend",
+      "displayName": "Friend",
+      "category": "Social",
       "isInferred": false,
       "explanation": null
     },
@@ -2840,6 +2986,24 @@
       "explanation": "full siblings are biological siblings"
     },
     {
+      "sourceCharacterId": "5f818689-bcf6-4c12-abf7-280b296f4b44",
+      "targetCharacterId": "0bd02d12-1f60-4223-8f99-4a533bd93baf",
+      "typeId": "societal-artist",
+      "displayName": "Artist",
+      "category": "Societal",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "5f818689-bcf6-4c12-abf7-280b296f4b44",
+      "targetCharacterId": "ea8fc1b3-5cfc-4801-b59d-3f8ae3bf48fa",
+      "typeId": "social-childhood-friend",
+      "displayName": "Childhood friend",
+      "category": "Social",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
       "sourceCharacterId": "62999042-4409-45d6-babd-b5ab4d2716e6",
       "targetCharacterId": "0bd02d12-1f60-4223-8f99-4a533bd93baf",
       "typeId": "social-close-friend",
@@ -2984,6 +3148,15 @@
       "explanation": null
     },
     {
+      "sourceCharacterId": "90fa5724-6ed4-45f9-8b9d-6c0e2a6522ab",
+      "targetCharacterId": "4904d960-068b-4c18-b1a4-827c9f0f0440",
+      "typeId": "social-friend",
+      "displayName": "Friend",
+      "category": "Social",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
       "sourceCharacterId": "a01914e1-35f9-4d1e-9d44-5c67e248a201",
       "targetCharacterId": "12b688d3-7482-4713-819a-7a8364146654",
       "typeId": "societal-employee",
@@ -3079,6 +3252,33 @@
       "typeId": "romantic-spouse",
       "displayName": "Spouse",
       "category": "Romantic",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "ea8fc1b3-5cfc-4801-b59d-3f8ae3bf48fa",
+      "targetCharacterId": "5f818689-bcf6-4c12-abf7-280b296f4b44",
+      "typeId": "social-childhood-friend",
+      "displayName": "Childhood friend",
+      "category": "Social",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "f8b0be58-36d7-4d6c-9471-0f9103febcd0",
+      "targetCharacterId": "22e29e80-1195-4dfc-9188-1610e2734717",
+      "typeId": "romantic-platonic-soulmate",
+      "displayName": "Platonic soulmate",
+      "category": "Romantic",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "f8b0be58-36d7-4d6c-9471-0f9103febcd0",
+      "targetCharacterId": "22e29e80-1195-4dfc-9188-1610e2734717",
+      "typeId": "social-best-friend",
+      "displayName": "Best friend",
+      "category": "Social",
       "isInferred": false,
       "explanation": null
     }
