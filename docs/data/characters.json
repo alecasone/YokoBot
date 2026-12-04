@@ -7,7 +7,7 @@
     "atlasTitle": "Relationship Atlas",
     "tagline": "The children under the great sun of Helios"
   },
-  "generatedAt": "2026-12-03T03:45:34.1473012+00:00",
+  "generatedAt": "2026-12-04T18:38:41.8256262+00:00",
   "characters": [
     {
       "publicId": "51200761-18ea-4ebf-aa2d-7421d6ee1e7d",
@@ -369,6 +369,22 @@
         "hair-colour": "Orange",
         "quote": "\u201CA true leader never begs for respect, he commands it.\u201D"
       }
+    },
+    {
+      "publicId": "87a4c3d6-b9c5-4ecf-b3df-c52aa6259622",
+      "name": "Hasan Al-Hadid",
+      "owner": {
+        "displayName": "y\u03B1m\u03B1o",
+        "discordId": "191035252137787392"
+      },
+      "aliases": [],
+      "age": "29",
+      "gender": "Male",
+      "region": "Solie",
+      "occupation": null,
+      "approvedAt": "2026-12-04T18:38:21.482215+00:00",
+      "reference": null,
+      "properties": {}
     },
     {
       "publicId": "2d6e7a7d-cdf6-405d-b87b-1d008f383a01",
