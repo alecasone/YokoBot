@@ -7,7 +7,7 @@
     "atlasTitle": "Relationship Atlas",
     "tagline": "The children under the great sun of Helios"
   },
-  "generatedAt": "2026-12-04T19:23:30.2911428+00:00",
+  "generatedAt": "2026-12-04T19:28:26.9222865+00:00",
   "characters": [
     {
       "publicId": "51200761-18ea-4ebf-aa2d-7421d6ee1e7d",
@@ -3109,6 +3109,15 @@
       "explanation": null
     },
     {
+      "sourceCharacterId": "87a4c3d6-b9c5-4ecf-b3df-c52aa6259622",
+      "targetCharacterId": "f73c9277-9bb6-4fde-bac9-4525504c86d3",
+      "typeId": "social-chosen-family",
+      "displayName": "Chosen family",
+      "category": "Social",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
       "sourceCharacterId": "8891e088-077b-47f9-9476-e0d4040ecdc0",
       "targetCharacterId": "0bd02d12-1f60-4223-8f99-4a533bd93baf",
       "typeId": "social-family-rival",
@@ -3311,6 +3320,15 @@
       "targetCharacterId": "130a626c-c198-440f-87d3-55265eb725fc",
       "typeId": "social-childhood-friend",
       "displayName": "Childhood friend",
+      "category": "Social",
+      "isInferred": false,
+      "explanation": null
+    },
+    {
+      "sourceCharacterId": "f73c9277-9bb6-4fde-bac9-4525504c86d3",
+      "targetCharacterId": "87a4c3d6-b9c5-4ecf-b3df-c52aa6259622",
+      "typeId": "social-chosen-family",
+      "displayName": "Chosen family",
       "category": "Social",
       "isInferred": false,
       "explanation": null
