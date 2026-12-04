@@ -7,7 +7,7 @@
     "atlasTitle": "Relationship Atlas",
     "tagline": "The children under the great sun of Helios"
   },
-  "generatedAt": "2026-12-04T18:39:16.7598475+00:00",
+  "generatedAt": "2026-12-04T18:40:24.2083219+00:00",
   "characters": [
     {
       "publicId": "51200761-18ea-4ebf-aa2d-7421d6ee1e7d",
@@ -389,7 +389,9 @@
         "value": "https://docs.google.com/document/d/1bkcTtBplnyzml4g4W07nM4Rmhjttf5IFCiLf_PMcKKo/edit?usp=sharing"
       },
       "properties": {
-        "eyecolor": "Dark brown"
+        "eyecolor": "Dark brown",
+        "hair-colour": "Also unless I\u0027ve missed it somewhere I believe he\u0027s missing a section for his hair color",
+        "quote": "tf"
       }
     },
     {
