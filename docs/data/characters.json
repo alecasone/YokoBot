@@ -7,7 +7,7 @@
     "atlasTitle": "Relationship Atlas",
     "tagline": "The children under the great sun of Helios"
   },
-  "generatedAt": "2026-12-04T23:08:42.7282205+00:00",
+  "generatedAt": "2026-12-08T17:19:17.3968195+00:00",
   "characters": [
     {
       "publicId": "51200761-18ea-4ebf-aa2d-7421d6ee1e7d",
@@ -565,30 +565,6 @@
         "eyecolor": "Violet blue",
         "hair-colour": "Black",
         "quote": "\u201CShe was made of moonlight\n and rebellion, a spell of power\n unbroken\u201D"
-      }
-    },
-    {
-      "publicId": "90fa5724-6ed4-45f9-8b9d-6c0e2a6522ab",
-      "name": "Maithili Chandrika",
-      "owner": {
-        "displayName": ". \u0741\u208A   \u22B9    . \u0741 Sel  \u02D1 \u05B4 \u0597 \u05B4 \u06EB",
-        "discordId": "1010807832490295297"
-      },
-      "aliases": [],
-      "age": "25",
-      "gender": "Female",
-      "region": "Obelia",
-      "occupation": "Court Performer",
-      "approvedAt": "2026-10-21T18:29:57.6723439+00:00",
-      "reference": {
-        "kind": "sheet",
-        "format": "link",
-        "value": "https://docs.google.com/document/d/1VAZv5Vwf3Z8lSrVdzO5LaXgcp8Mj9MbkGiqa1lVA_mI/edit?tab=t.0"
-      },
-      "properties": {
-        "eyecolor": "Deep Brown",
-        "hair-colour": "Dark Brown",
-        "quote": "\u201CA smile may welcome a stranger, a dance may captivate a king, and a gentle hand may conceal a thousand unspoken questions.\u201D"
       }
     },
     {
@@ -2785,15 +2761,6 @@
       "explanation": null
     },
     {
-      "sourceCharacterId": "4904d960-068b-4c18-b1a4-827c9f0f0440",
-      "targetCharacterId": "90fa5724-6ed4-45f9-8b9d-6c0e2a6522ab",
-      "typeId": "social-friend",
-      "displayName": "Friend",
-      "category": "Social",
-      "isInferred": false,
-      "explanation": null
-    },
-    {
       "sourceCharacterId": "4dfc0700-806d-4187-83c6-daec05562cf1",
       "targetCharacterId": "12b688d3-7482-4713-819a-7a8364146654",
       "typeId": "societal-diplomatic-ally",
@@ -3258,15 +3225,6 @@
       "typeId": "biological-nibling",
       "displayName": "Biological niece/nephew (nibling)",
       "category": "Biological",
-      "isInferred": false,
-      "explanation": null
-    },
-    {
-      "sourceCharacterId": "90fa5724-6ed4-45f9-8b9d-6c0e2a6522ab",
-      "targetCharacterId": "4904d960-068b-4c18-b1a4-827c9f0f0440",
-      "typeId": "social-friend",
-      "displayName": "Friend",
-      "category": "Social",
       "isInferred": false,
       "explanation": null
     },
