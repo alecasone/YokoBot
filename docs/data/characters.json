@@ -7,7 +7,7 @@
     "atlasTitle": "Relationship Atlas",
     "tagline": "The children under the great sun of Helios"
   },
-  "generatedAt": "2026-12-08T17:19:17.3968195+00:00",
+  "generatedAt": "2026-12-10T20:46:58.2173621+00:00",
   "characters": [
     {
       "publicId": "51200761-18ea-4ebf-aa2d-7421d6ee1e7d",
@@ -80,6 +80,29 @@
       "properties": {
         "hair-colour": "Dark Brown",
         "quote": "\u201CIf my mother and father could see me now\u2026 I best not think of it.\u201D"
+      }
+    },
+    {
+      "publicId": "4b8a3675-dbe0-417c-87e3-91dfbbc8ffcd",
+      "name": "Arcadius Nachtveld",
+      "owner": {
+        "displayName": "Zephyrus",
+        "discordId": "1029813150788354078"
+      },
+      "aliases": [],
+      "age": "25",
+      "gender": "Nonbinary",
+      "region": "Obelia",
+      "occupation": "Artificer",
+      "approvedAt": "2026-12-10T20:46:12.8207471+00:00",
+      "reference": {
+        "kind": "sheet",
+        "format": "link",
+        "value": "https://docs.google.com/document/d/1SHmRZCT-XPpUsI75ymML-PKd73-l1msBc8rwVWvYE68/edit?usp=drivesdk"
+      },
+      "properties": {
+        "eyecolor": "Blue",
+        "hair-colour": "Blonde"
       }
     },
     {
