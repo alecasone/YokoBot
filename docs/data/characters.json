@@ -7,7 +7,7 @@
     "atlasTitle": "Relationship Atlas",
     "tagline": "The children under the great sun of Helios"
   },
-  "generatedAt": "2026-12-10T21:27:36.2087124+00:00",
+  "generatedAt": "2026-12-11T15:30:38.2381407+00:00",
   "characters": [
     {
       "publicId": "51200761-18ea-4ebf-aa2d-7421d6ee1e7d",
@@ -252,7 +252,7 @@
       "publicId": "5f818689-bcf6-4c12-abf7-280b296f4b44",
       "name": "Clarus Ovidius",
       "owner": {
-        "displayName": "Kadi",
+        "displayName": "Goofy",
         "discordId": "386898938893959169"
       },
       "aliases": [],
@@ -300,7 +300,7 @@
       "publicId": "4904d960-068b-4c18-b1a4-827c9f0f0440",
       "name": "Dulce Raffaella",
       "owner": {
-        "displayName": "Kadi",
+        "displayName": "Goofy",
         "discordId": "386898938893959169"
       },
       "aliases": [],
@@ -892,7 +892,7 @@
       "publicId": "22e29e80-1195-4dfc-9188-1610e2734717",
       "name": "Ximena Van Renesse",
       "owner": {
-        "displayName": "Kadi",
+        "displayName": "Goofy",
         "discordId": "386898938893959169"
       },
       "aliases": [],
