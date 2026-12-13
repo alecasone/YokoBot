@@ -7,7 +7,7 @@
     "atlasTitle": "Relationship Atlas",
     "tagline": "The children under the great sun of Helios"
   },
-  "generatedAt": "2026-12-13T04:05:34.3969155+00:00",
+  "generatedAt": "2026-12-13T07:06:04.1358626+00:00",
   "characters": [
     {
       "publicId": "51200761-18ea-4ebf-aa2d-7421d6ee1e7d",
@@ -341,6 +341,22 @@
       "properties": {
         "eyecolor": "Green"
       }
+    },
+    {
+      "publicId": "6e806d62-35a1-4e74-9d08-b2e93991e48f",
+      "name": "Elio Paulus",
+      "owner": {
+        "displayName": ". \u0741\u208A   \u22B9    . \u0741 Sel  \u02D1 \u05B4 \u0597 \u05B4 \u06EB",
+        "discordId": "1010807832490295297"
+      },
+      "aliases": [],
+      "age": "21",
+      "gender": "Male",
+      "region": "Obelia",
+      "occupation": null,
+      "approvedAt": "2026-12-13T07:05:43.7713197+00:00",
+      "reference": null,
+      "properties": {}
     },
     {
       "publicId": "f8b0be58-36d7-4d6c-9471-0f9103febcd0",
